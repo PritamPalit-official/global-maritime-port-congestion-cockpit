@@ -1,0 +1,61 @@
+{
+  "project": "Global Maritime & Air Supply Chain Port Congestion Cockpit",
+  "data_source": "synthetic_dataco_seed42",
+  "seed": 42,
+  "total_orders": 180000,
+  "total_sales_usd": 85686681.57,
+  "total_profit_usd": 15912035.57,
+  "global_late_rate_pct": 77.82,
+  "global_on_time_sla_pct": 22.18,
+  "avg_actual_shipping_days": 5.45,
+  "avg_customs_clearance_days": 1.42,
+  "distinct_corridors": 119,
+  "distinct_destination_countries": 17,
+  "lod_highlights": {
+    "highest_p90_country": "Nigeria",
+    "highest_p90_days": 9.79,
+    "highest_p90_exclude_mode_median_days": 6.99,
+    "highest_mode_excess_country": "Mexico",
+    "highest_mode_excess_days": 1.2
+  },
+  "reroute_second_class_100pct": {
+    "target_mode": "Second Class",
+    "corridor_late_threshold": 0.5,
+    "margin_percentile": 0.75,
+    "reroute_share": 1.0,
+    "eligible_orders": 26173,
+    "rerouted_orders": 26173,
+    "margin_p75_cutoff_usd": 115.63,
+    "baseline_sla_on_time_pct": 22.1794,
+    "simulated_sla_on_time_pct": 30.1594,
+    "sla_gain_pp": 7.98,
+    "additional_freight_cost_usd": 633386.6,
+    "churn_penalty_saved_usd": 1701651.58,
+    "net_margin_impact_usd": 1068264.97,
+    "roi_ratio": 2.6866,
+    "late_orders_cured": 14364
+  },
+  "reroute_first_class_air_100pct": {
+    "target_mode": "First Class",
+    "corridor_late_threshold": 0.5,
+    "margin_percentile": 0.75,
+    "reroute_share": 1.0,
+    "eligible_orders": 26173,
+    "rerouted_orders": 26173,
+    "margin_p75_cutoff_usd": 115.63,
+    "baseline_sla_on_time_pct": 22.1794,
+    "simulated_sla_on_time_pct": 34.0689,
+    "sla_gain_pp": 11.8894,
+    "additional_freight_cost_usd": 1941513.57,
+    "churn_penalty_saved_usd": 2533202.1,
+    "net_margin_impact_usd": 591688.53,
+    "roi_ratio": 1.3048,
+    "late_orders_cured": 21401
+  },
+  "charts_generated": [
+    "01_global_corridor_congestion_map.png",
+    "02_lod_mode_vs_customs_decomposition.png",
+    "03_freight_rerouting_simulator_tradeoff.png",
+    "04_market_mode_sla_heatmap_and_trend.png"
+  ]
+}

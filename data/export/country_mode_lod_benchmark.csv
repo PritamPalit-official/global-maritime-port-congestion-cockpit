@@ -1,0 +1,69 @@
+destination_country,market,shipping_mode,freight_tier,order_count,late_rate,actual_median_days,actual_mean_days,avg_scheduled_days,avg_transit_days,avg_customs_days,exclude_mode_median_days,fixed_country_p90_days,mode_transit_excess_days,port_tail_spread_days,bottleneck_driver,total_sales_usd,total_profit_usd,avg_profit_usd
+Nigeria,Africa,First Class,Air Freight,1224,0.937908,3.99,4.0299,2.2,1.4577,2.5722,6.99,9.79,-3.0,2.8,Customs & Port Bottleneck,588977.32,108864.25,88.94
+Nigeria,Africa,Same Day,Express Air Charter,544,0.96875,3.54,3.4859,1.3,0.8841,2.6019,6.99,9.79,-3.45,2.8,Customs & Port Bottleneck,263208.38,49131.98,90.32
+Nigeria,Africa,Second Class,Priority Ocean / Rail,1507,0.960849,6.17,6.1608,3.6,2.8443,3.3165,6.99,9.79,-0.82,2.8,Customs & Port Bottleneck,718215.52,132876.6,88.17
+Nigeria,Africa,Standard Class,Ocean / Standard,4734,0.941487,8.13,8.1506,5.5,4.8567,3.294,6.99,9.79,1.14,2.8,Customs & Port Bottleneck,2257657.52,418624.36,88.43
+Brazil,LATAM,First Class,Air Freight,2068,0.891683,3.57,3.5873,2.2,1.4682,2.1189,6.57,9.28,-3.0,2.71,Customs & Port Bottleneck,971799.06,182663.78,88.33
+Brazil,LATAM,Same Day,Express Air Charter,929,0.955867,3.0,3.0291,1.3,0.8667,2.1621,6.57,9.28,-3.57,2.71,Customs & Port Bottleneck,456501.09,83873.97,90.28
+Brazil,LATAM,Second Class,Priority Ocean / Rail,2596,0.936441,5.62,5.6204,3.6,2.8493,2.771,6.57,9.28,-0.95,2.71,Customs & Port Bottleneck,1215603.29,224999.25,86.67
+Brazil,LATAM,Standard Class,Ocean / Standard,7985,0.924859,7.74,7.7597,5.5,4.9818,2.778,6.57,9.28,1.17,2.71,Customs & Port Bottleneck,3802887.95,708371.22,88.71
+Philippines,APAC,First Class,Air Freight,1189,0.8545,3.23,3.2057,2.2,1.4862,1.7195,6.4,8.94,-3.17,2.54,Customs & Port Bottleneck,552001.97,100457.48,84.49
+Philippines,APAC,Same Day,Express Air Charter,574,0.942509,2.6,2.6075,1.3,0.8818,1.7258,6.4,8.94,-3.8,2.54,Customs & Port Bottleneck,274649.98,50749.18,88.41
+Philippines,APAC,Second Class,Priority Ocean / Rail,1504,0.911569,5.2,5.2094,3.6,2.9791,2.2304,6.4,8.94,-1.2,2.54,Customs & Port Bottleneck,718942.69,135166.16,89.87
+Philippines,APAC,Standard Class,Ocean / Standard,4827,0.927491,7.57,7.5626,5.5,5.302,2.2606,6.4,8.94,1.17,2.54,Customs & Port Bottleneck,2305137.46,428230.29,88.72
+South Africa,Africa,First Class,Air Freight,1195,0.854393,3.18,3.1812,2.2,1.4615,1.7195,6.18,8.75,-3.0,2.57,Customs & Port Bottleneck,550100.91,100970.04,84.49
+South Africa,Africa,Same Day,Express Air Charter,550,0.943636,2.53,2.6285,1.3,0.8753,1.7531,6.18,8.75,-3.65,2.57,Customs & Port Bottleneck,270022.74,50259.48,91.38
+South Africa,Africa,Second Class,Priority Ocean / Rail,1561,0.899423,5.1,5.1089,3.6,2.9253,2.1835,6.18,8.75,-1.08,2.57,Customs & Port Bottleneck,714043.69,131131.07,84.0
+South Africa,Africa,Standard Class,Ocean / Standard,4751,0.902968,7.3,7.3453,5.5,5.1425,2.2028,6.18,8.75,1.12,2.57,Customs & Port Bottleneck,2265489.58,422337.88,88.89
+India,APAC,First Class,Air Freight,2049,0.878477,3.48,3.4669,2.2,1.4409,2.026,6.13,8.68,-2.65,2.55,Customs & Port Bottleneck,947045.24,175870.34,85.83
+India,APAC,Same Day,Express Air Charter,972,0.952675,2.81,2.8063,1.3,0.8414,1.9652,6.13,8.68,-3.32,2.55,Customs & Port Bottleneck,466272.84,85834.66,88.31
+India,APAC,Second Class,Priority Ocean / Rail,2603,0.910872,5.34,5.322,3.6,2.763,2.559,6.13,8.68,-0.79,2.55,Customs & Port Bottleneck,1248314.45,232952.22,89.49
+India,APAC,Standard Class,Ocean / Standard,8056,0.873262,7.24,7.2315,5.5,4.6792,2.5523,6.13,8.68,1.11,2.55,Customs & Port Bottleneck,3856964.38,716989.84,89.0
+Indonesia,APAC,First Class,Air Freight,1334,0.877061,3.33,3.3324,2.2,1.4673,1.865,6.09,8.6,-2.76,2.51,Customs & Port Bottleneck,649529.49,120565.91,90.38
+Indonesia,APAC,Same Day,Express Air Charter,616,0.944805,2.685,2.7092,1.3,0.8547,1.8541,6.09,8.6,-3.405,2.51,Customs & Port Bottleneck,283675.88,52203.62,84.75
+Indonesia,APAC,Second Class,Priority Ocean / Rail,1721,0.904707,5.2,5.1885,3.6,2.83,2.3583,6.09,8.6,-0.89,2.51,Customs & Port Bottleneck,827089.26,151572.26,88.07
+Indonesia,APAC,Standard Class,Ocean / Standard,5236,0.87605,7.15,7.1773,5.5,4.8232,2.354,6.09,8.6,1.06,2.51,Customs & Port Bottleneck,2482713.73,455085.78,86.91
+Colombia,LATAM,First Class,Air Freight,1477,0.834123,3.05,3.0599,2.2,1.479,1.5809,6.11,8.539,-3.06,2.429,Customs & Port Bottleneck,705812.19,132233.27,89.53
+Colombia,LATAM,Same Day,Express Air Charter,673,0.940565,2.47,2.5262,1.3,0.8958,1.6305,6.11,8.539,-3.64,2.429,Customs & Port Bottleneck,300869.21,55512.01,82.48
+Colombia,LATAM,Second Class,Priority Ocean / Rail,1872,0.89797,4.96,4.9731,3.6,2.9518,2.0211,6.11,8.539,-1.15,2.429,Customs & Port Bottleneck,875496.23,161982.5,86.53
+Colombia,LATAM,Standard Class,Ocean / Standard,5900,0.89322,7.21,7.2148,5.5,5.1617,2.0531,6.11,8.539,1.1,2.429,Customs & Port Bottleneck,2799333.06,519384.16,88.03
+United Kingdom,Europe,First Class,Air Freight,1593,0.721281,2.62,2.6172,2.2,1.4951,1.1221,5.87,8.3,-3.25,2.43,Mixed Schedule & Port Congestion,754817.64,139970.8,87.87
+United Kingdom,Europe,Same Day,Express Air Charter,751,0.868176,2.02,2.026,1.3,0.9257,1.1004,5.87,8.3,-3.85,2.43,Mixed Schedule & Port Congestion,356131.26,65654.73,87.42
+United Kingdom,Europe,Second Class,Priority Ocean / Rail,1978,0.821031,4.5,4.5021,3.6,3.0781,1.4242,5.87,8.3,-1.37,2.43,Mixed Schedule & Port Congestion,932664.32,173395.41,87.66
+United Kingdom,Europe,Standard Class,Ocean / Standard,6317,0.88808,7.03,7.0497,5.5,5.63,1.4197,5.87,8.3,1.16,2.43,Mode-Specific Transit Delay,3048094.49,565378.36,89.5
+Mexico,LATAM,First Class,Air Freight,1865,0.590885,2.37,2.3833,2.2,1.5146,0.8686,5.82,8.21,-3.45,2.39,Mixed Schedule & Port Congestion,865634.88,163207.86,87.51
+Mexico,LATAM,Same Day,Express Air Charter,933,0.808146,1.82,1.8283,1.3,0.9405,0.888,5.82,8.21,-4.0,2.39,Mixed Schedule & Port Congestion,449300.83,81713.93,87.58
+Mexico,LATAM,Second Class,Priority Ocean / Rail,2439,0.776958,4.3,4.3089,3.6,3.2005,1.1087,5.82,8.21,-1.52,2.39,Mixed Schedule & Port Congestion,1137059.21,210850.56,86.45
+Mexico,LATAM,Standard Class,Ocean / Standard,7532,0.886352,7.02,7.0297,5.5,5.9287,1.101,5.82,8.21,1.2,2.39,Mode-Specific Transit Delay,3597292.58,668424.28,88.74
+Chile,LATAM,First Class,Air Freight,1407,0.518834,2.24,2.2579,2.2,1.5082,0.7497,5.44,7.788,-3.2,2.348,Mixed Schedule & Port Congestion,692212.31,128764.82,91.52
+Chile,LATAM,Same Day,Express Air Charter,622,0.765273,1.67,1.6759,1.3,0.9189,0.7575,5.44,7.788,-3.77,2.348,Mixed Schedule & Port Congestion,301127.13,55316.72,88.93
+Chile,LATAM,Second Class,Priority Ocean / Rail,1723,0.684272,4.05,4.0466,3.6,3.0922,0.9543,5.44,7.788,-1.39,2.348,Mixed Schedule & Port Congestion,802600.6,146827.73,85.22
+Chile,LATAM,Standard Class,Ocean / Standard,5401,0.812627,6.6,6.596,5.5,5.651,0.945,5.44,7.788,1.16,2.348,Mode-Specific Transit Delay,2598919.12,484216.34,89.65
+Australia,APAC,First Class,Air Freight,1218,0.390805,2.07,2.0851,2.2,1.5274,0.5577,5.37,7.72,-3.3,2.35,Controlled Corridor,578604.73,107199.49,88.01
+Australia,APAC,Same Day,Express Air Charter,556,0.67446,1.485,1.515,1.3,0.9428,0.5718,5.37,7.72,-3.885,2.35,Mixed Schedule & Port Congestion,264586.64,49876.21,89.71
+Australia,APAC,Second Class,Priority Ocean / Rail,1577,0.615092,3.85,3.8506,3.6,3.1598,0.6909,5.37,7.72,-1.52,2.35,Mixed Schedule & Port Congestion,729858.42,134084.5,85.03
+Australia,APAC,Standard Class,Ocean / Standard,4743,0.810668,6.56,6.5683,5.5,5.8736,0.6947,5.37,7.72,1.19,2.35,Mode-Specific Transit Delay,2260186.77,416726.08,87.86
+Malaysia,APAC,First Class,Air Freight,1447,0.521769,2.24,2.2381,2.2,1.4949,0.7431,5.35,7.69,-3.11,2.34,Mixed Schedule & Port Congestion,691583.92,129886.12,89.76
+Malaysia,APAC,Same Day,Express Air Charter,667,0.746627,1.61,1.6432,1.3,0.9145,0.7287,5.35,7.69,-3.74,2.34,Mixed Schedule & Port Congestion,318476.28,59839.17,89.71
+Malaysia,APAC,Second Class,Priority Ocean / Rail,1834,0.647219,3.94,3.9513,3.6,3.0597,0.8915,5.35,7.69,-1.41,2.34,Mixed Schedule & Port Congestion,865504.44,161176.74,87.88
+Malaysia,APAC,Standard Class,Ocean / Standard,5902,0.783124,6.48,6.4798,5.5,5.5724,0.9074,5.35,7.69,1.13,2.34,Mode-Specific Transit Delay,2809737.26,526007.92,89.12
+United States,USCA,First Class,Air Freight,2305,0.37397,2.03,2.0466,2.2,1.5333,0.5133,5.24,7.55,-3.21,2.31,Controlled Corridor,1109719.61,206110.6,89.42
+United States,USCA,Same Day,Express Air Charter,1091,0.624198,1.44,1.4635,1.3,0.9403,0.5231,5.24,7.55,-3.8,2.31,Mixed Schedule & Port Congestion,502359.04,92340.25,84.64
+United States,USCA,Second Class,Priority Ocean / Rail,2929,0.589621,3.78,3.7849,3.6,3.1487,0.6364,5.24,7.55,-1.46,2.31,Mixed Schedule & Port Congestion,1381309.2,258487.31,88.25
+United States,USCA,Standard Class,Ocean / Standard,9061,0.77817,6.4,6.4147,5.5,5.7792,0.6356,5.24,7.55,1.16,2.31,Mode-Specific Transit Delay,4330901.8,804941.55,88.84
+Canada,USCA,First Class,Air Freight,1724,0.422854,2.095,2.1112,2.2,1.5101,0.601,5.21,7.46,-3.115,2.25,Controlled Corridor,832015.58,154870.29,89.83
+Canada,USCA,Same Day,Express Air Charter,818,0.656479,1.48,1.5128,1.3,0.9244,0.5883,5.21,7.46,-3.73,2.25,Mixed Schedule & Port Congestion,407061.54,77479.98,94.72
+Canada,USCA,Second Class,Priority Ocean / Rail,2127,0.597085,3.8,3.8328,3.6,3.0855,0.7473,5.21,7.46,-1.41,2.25,Mixed Schedule & Port Congestion,1038545.02,193674.2,91.06
+Canada,USCA,Standard Class,Ocean / Standard,6878,0.751963,6.31,6.311,5.5,5.5817,0.7291,5.21,7.46,1.1,2.25,Mode-Specific Transit Delay,3276623.95,609598.34,88.63
+France,Europe,First Class,Air Freight,1586,0.38966,2.05,2.0393,2.2,1.4961,0.5431,4.94,7.232,-2.89,2.292,Controlled Corridor,754277.84,142212.99,89.67
+France,Europe,Same Day,Express Air Charter,760,0.617105,1.425,1.4521,1.3,0.9055,0.5463,4.94,7.232,-3.515,2.292,Mixed Schedule & Port Congestion,353192.04,64315.59,84.63
+France,Europe,Second Class,Priority Ocean / Rail,2154,0.556639,3.71,3.72,3.6,3.0304,0.6894,4.94,7.232,-1.23,2.292,Mixed Schedule & Port Congestion,1019851.73,188571.64,87.54
+France,Europe,Standard Class,Ocean / Standard,6369,0.679699,6.05,6.0804,5.5,5.3854,0.6948,4.94,7.232,1.11,2.292,Mode-Specific Transit Delay,3006484.1,558908.67,87.75
+Spain,Europe,First Class,Air Freight,1380,0.413043,2.08,2.105,2.2,1.4938,0.6114,4.93,7.23,-2.85,2.3,Controlled Corridor,657521.34,122719.84,88.93
+Spain,Europe,Same Day,Express Air Charter,633,0.63981,1.46,1.5013,1.3,0.8826,0.6183,4.93,7.23,-3.47,2.3,Mixed Schedule & Port Congestion,318855.81,59319.5,93.71
+Spain,Europe,Second Class,Priority Ocean / Rail,1704,0.553404,3.715,3.7547,3.6,2.9668,0.7878,4.93,7.23,-1.215,2.3,Mixed Schedule & Port Congestion,797994.8,149192.39,87.55
+Spain,Europe,Standard Class,Ocean / Standard,5179,0.682178,6.07,6.0809,5.5,5.2805,0.8003,4.93,7.23,1.14,2.3,Mode-Specific Transit Delay,2459420.82,460783.95,88.97
+Germany,Europe,First Class,Air Freight,1903,0.338413,1.96,1.9751,2.2,1.5043,0.4707,4.91,7.17,-2.95,2.26,Controlled Corridor,909996.8,169515.05,89.08
+Germany,Europe,Same Day,Express Air Charter,872,0.575688,1.37,1.389,1.3,0.9136,0.4753,4.91,7.17,-3.54,2.26,Mixed Schedule & Port Congestion,418042.98,76147.74,87.33
+Germany,Europe,Second Class,Priority Ocean / Rail,2433,0.505549,3.61,3.6243,3.6,3.0355,0.5888,4.91,7.17,-1.3,2.26,Mixed Schedule & Port Congestion,1171831.22,215536.28,88.59
+Germany,Europe,Standard Class,Ocean / Standard,7342,0.685236,6.06,6.0682,5.5,5.4843,0.5839,4.91,7.17,1.15,2.26,Mode-Specific Transit Delay,3517928.41,649898.08,88.52

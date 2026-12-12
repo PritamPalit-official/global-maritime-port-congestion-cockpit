@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/raw/*.csv
+data/export/fact_*.csv
+*.duckdb
+*.duckdb.wal
+*.log
+.DS_Store
