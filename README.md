@@ -2,6 +2,8 @@
 
 [![Python CI](https://github.com/PritamPalit-official/global-maritime-port-congestion-cockpit/actions/workflows/ci.yml/badge.svg)](https://github.com/PritamPalit-official/global-maritime-port-congestion-cockpit/actions/workflows/ci.yml)
 
+**Live Streamlit App:** [https://pritampalit-official-global-maritime-port-congestion-app-6vm6ob.streamlit.app/](https://pritampalit-official-global-maritime-port-congestion-app-6vm6ob.streamlit.app/)
+
 End-to-end supply chain bottleneck analytics, **DuckDB** warehouse & **Tableau Public** LOD parity layer, and an interactive **Freight Mode Rerouting Simulator** built on **180,000** international freight orders across **5 global markets** (`APAC`, `LATAM`, `Europe`, `USCA`, `Africa`), **7 origin fulfillment hubs**, and **17 destination country ports** (**119** active freight corridors).
 
 ---
